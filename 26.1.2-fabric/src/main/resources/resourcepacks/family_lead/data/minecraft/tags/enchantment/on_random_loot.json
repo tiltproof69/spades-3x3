@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "spades:seismic_shift",
+    "spades:tunneler",
+    "spades:magnetism",
+    "spades:molten_core",
+    "spades:radiance"
+  ]
+}

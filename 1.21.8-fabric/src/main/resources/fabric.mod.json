@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "spades",
+  "version": "2.3",
+  "name": "Spades 3x3!",
+  "description": "Tiered spades that dig a 3x3 area in one swing, bring down whole sand and gravel stacks, and make the ground erupt under mobs. Part of the 3x3 family with Hammers, Double Axes and Spaxers.",
+  "authors": [
+    "Marvvinekk"
+  ],
+  "contact": {
+    "homepage": "https://www.curseforge.com/members/marvvinekk/projects",
+    "issues": "https://github.com/tiltproof69/spades-3x3/issues"
+  },
+  "license": "MIT",
+  "icon": "logo.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.marvvinekk.spades.SpadesMod"
+    ],
+    "client": [
+      "com.marvvinekk.spades.SpadesClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.17.2",
+    "minecraft": ">=1.21.8 <1.21.9",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

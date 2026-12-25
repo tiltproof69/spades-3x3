@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "spades:wooden_spade",
+    "spades:stone_spade",
+    "spades:iron_spade",
+    "spades:golden_spade",
+    "spades:diamond_spade",
+    "spades:netherite_spade",
+    "spades:enhanced_wooden_spade",
+    "spades:enhanced_stone_spade",
+    "spades:enhanced_iron_spade",
+    "spades:enhanced_golden_spade",
+    "spades:enhanced_diamond_spade",
+    "spades:enhanced_netherite_spade"
+  ]
+}

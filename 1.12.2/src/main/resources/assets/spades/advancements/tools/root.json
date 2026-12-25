@@ -1,0 +1,134 @@
+{
+  "display": {
+    "icon": {
+      "item": "spades:iron_spade"
+    },
+    "title": {
+      "translate": "advancements.spades.root.title"
+    },
+    "description": {
+      "translate": "advancements.spades.root.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false,
+    "background": "minecraft:textures/blocks/dirt.png"
+  },
+  "criteria": {
+    "has_diamond_spade": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "spades:diamond_spade"
+          }
+        ]
+      }
+    },
+    "has_golden_spade": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "spades:golden_spade"
+          }
+        ]
+      }
+    },
+    "has_iron_spade": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "spades:iron_spade"
+          }
+        ]
+      }
+    },
+    "has_stone_spade": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "spades:stone_spade"
+          }
+        ]
+      }
+    },
+    "has_wooden_spade": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "spades:wooden_spade"
+          }
+        ]
+      }
+    },
+    "has_enhanced_diamond_spade": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "spades:enhanced_diamond_spade"
+          }
+        ]
+      }
+    },
+    "has_enhanced_golden_spade": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "spades:enhanced_golden_spade"
+          }
+        ]
+      }
+    },
+    "has_enhanced_iron_spade": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "spades:enhanced_iron_spade"
+          }
+        ]
+      }
+    },
+    "has_enhanced_stone_spade": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "spades:enhanced_stone_spade"
+          }
+        ]
+      }
+    },
+    "has_enhanced_wooden_spade": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "spades:enhanced_wooden_spade"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_diamond_spade",
+      "has_enhanced_diamond_spade",
+      "has_enhanced_golden_spade",
+      "has_enhanced_iron_spade",
+      "has_enhanced_stone_spade",
+      "has_enhanced_wooden_spade",
+      "has_golden_spade",
+      "has_iron_spade",
+      "has_stone_spade",
+      "has_wooden_spade"
+    ]
+  ]
+}

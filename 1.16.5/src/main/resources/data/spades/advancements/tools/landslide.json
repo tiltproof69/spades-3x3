@@ -1,0 +1,252 @@
+{
+  "parent": "spades:tools/root",
+  "display": {
+    "icon": {
+      "item": "spades:diamond_spade"
+    },
+    "title": {
+      "translate": "advancements.spades.landslide.title"
+    },
+    "description": {
+      "translate": "advancements.spades.landslide.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_diamond_spade": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "spades:diamond_spade",
+            "enchantments": [
+              {
+                "enchantment": "spades:landslide",
+                "levels": {
+                  "min": 1
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "has_golden_spade": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "spades:golden_spade",
+            "enchantments": [
+              {
+                "enchantment": "spades:landslide",
+                "levels": {
+                  "min": 1
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "has_iron_spade": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "spades:iron_spade",
+            "enchantments": [
+              {
+                "enchantment": "spades:landslide",
+                "levels": {
+                  "min": 1
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "has_netherite_spade": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "spades:netherite_spade",
+            "enchantments": [
+              {
+                "enchantment": "spades:landslide",
+                "levels": {
+                  "min": 1
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "has_stone_spade": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "spades:stone_spade",
+            "enchantments": [
+              {
+                "enchantment": "spades:landslide",
+                "levels": {
+                  "min": 1
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "has_wooden_spade": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "spades:wooden_spade",
+            "enchantments": [
+              {
+                "enchantment": "spades:landslide",
+                "levels": {
+                  "min": 1
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "has_enhanced_diamond_spade": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "spades:enhanced_diamond_spade",
+            "enchantments": [
+              {
+                "enchantment": "spades:landslide",
+                "levels": {
+                  "min": 1
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "has_enhanced_golden_spade": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "spades:enhanced_golden_spade",
+            "enchantments": [
+              {
+                "enchantment": "spades:landslide",
+                "levels": {
+                  "min": 1
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "has_enhanced_iron_spade": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "spades:enhanced_iron_spade",
+            "enchantments": [
+              {
+                "enchantment": "spades:landslide",
+                "levels": {
+                  "min": 1
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "has_enhanced_netherite_spade": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "spades:enhanced_netherite_spade",
+            "enchantments": [
+              {
+                "enchantment": "spades:landslide",
+                "levels": {
+                  "min": 1
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "has_enhanced_stone_spade": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "spades:enhanced_stone_spade",
+            "enchantments": [
+              {
+                "enchantment": "spades:landslide",
+                "levels": {
+                  "min": 1
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "has_enhanced_wooden_spade": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "spades:enhanced_wooden_spade",
+            "enchantments": [
+              {
+                "enchantment": "spades:landslide",
+                "levels": {
+                  "min": 1
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_diamond_spade",
+      "has_enhanced_diamond_spade",
+      "has_enhanced_golden_spade",
+      "has_enhanced_iron_spade",
+      "has_enhanced_netherite_spade",
+      "has_enhanced_stone_spade",
+      "has_enhanced_wooden_spade",
+      "has_golden_spade",
+      "has_iron_spade",
+      "has_netherite_spade",
+      "has_stone_spade",
+      "has_wooden_spade"
+    ]
+  ]
+}

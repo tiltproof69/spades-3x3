@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "spades",
+  "pattern": [
+    " aa",
+    " ba",
+    "c  "
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:iron_ingot"
+    },
+    "b": {
+      "item": "minecraft:iron_block"
+    },
+    "c": {
+      "type": "forge:ore_dict",
+      "ore": "es"
+    }
+  },
+  "result": {
+    "item": "spades:enhanced_iron_spade",
+    "count": 1
+  }
+}

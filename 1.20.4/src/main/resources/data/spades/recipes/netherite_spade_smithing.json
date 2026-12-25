@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "tag": "spades:no_template"
+  },
+  "base": {
+    "item": "spades:diamond_spade"
+  },
+  "addition": {
+    "item": "minecraft:netherite_ingot"
+  },
+  "result": {
+    "item": "spades:netherite_spade"
+  }
+}

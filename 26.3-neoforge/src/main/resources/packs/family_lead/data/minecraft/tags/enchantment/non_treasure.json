@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "spades:tunneler",
+    "spades:magnetism",
+    "spades:molten_core",
+    "spades:radiance"
+  ]
+}

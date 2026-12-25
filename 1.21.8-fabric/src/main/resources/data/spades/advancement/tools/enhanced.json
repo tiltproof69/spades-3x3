@@ -1,0 +1,43 @@
+{
+  "parent": "spades:tools/root",
+  "display": {
+    "icon": {
+      "id": "spades:enhanced_iron_spade"
+    },
+    "title": {
+      "translate": "advancements.spades.enhanced.title"
+    },
+    "description": {
+      "translate": "advancements.spades.enhanced.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_tool": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "spades:enhanced_copper_spade",
+              "spades:enhanced_diamond_spade",
+              "spades:enhanced_golden_spade",
+              "spades:enhanced_iron_spade",
+              "spades:enhanced_netherite_spade",
+              "spades:enhanced_stone_spade",
+              "spades:enhanced_wooden_spade"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_tool"
+    ]
+  ]
+}

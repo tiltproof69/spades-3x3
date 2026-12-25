@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "hammers:thunderstrike",
+      "required": false
+    },
+    {
+      "id": "double_axes:whirlwind",
+      "required": false
+    }
+  ]
+}

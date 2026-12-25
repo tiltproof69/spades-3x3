@@ -1,0 +1,35 @@
+{
+  "parent": "spades:tools/enhanced",
+  "display": {
+    "icon": {
+      "item": "spades:enhanced_netherite_spade"
+    },
+    "title": {
+      "translate": "advancements.spades.top.title"
+    },
+    "description": {
+      "translate": "advancements.spades.top.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_enhanced_netherite_spade": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "item": "spades:enhanced_netherite_spade"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_enhanced_netherite_spade"
+    ]
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " aa",
+    " ba",
+    "c  "
+  ],
+  "key": {
+    "a": "minecraft:gold_ingot",
+    "b": "minecraft:gold_block",
+    "c": "#forge:es"
+  },
+  "result": {
+    "id": "spades:enhanced_golden_spade",
+    "count": 1
+  }
+}

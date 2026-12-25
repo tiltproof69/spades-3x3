@@ -1,0 +1,60 @@
+{
+  "parent": "spades:tools/root",
+  "display": {
+    "icon": {
+      "id": "spades:diamond_spade"
+    },
+    "title": {
+      "translate": "advancements.spades.landslide.title"
+    },
+    "description": {
+      "translate": "advancements.spades.landslide.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_tool": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "spades:copper_spade",
+              "spades:diamond_spade",
+              "spades:golden_spade",
+              "spades:iron_spade",
+              "spades:netherite_spade",
+              "spades:stone_spade",
+              "spades:wooden_spade",
+              "spades:enhanced_copper_spade",
+              "spades:enhanced_diamond_spade",
+              "spades:enhanced_golden_spade",
+              "spades:enhanced_iron_spade",
+              "spades:enhanced_netherite_spade",
+              "spades:enhanced_stone_spade",
+              "spades:enhanced_wooden_spade"
+            ],
+            "predicates": {
+              "minecraft:enchantments": [
+                {
+                  "enchantment": "spades:landslide",
+                  "levels": {
+                    "min": 1
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_tool"
+    ]
+  ]
+}
