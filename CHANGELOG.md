@@ -5,7 +5,7 @@
 Rebuilt from the ground up, and now called **Spades 3x3!** Your old spades and Seismic Shift stay.
 
 **New**
-- **21 versions** in one go: Minecraft 1.12.2 to 26.4.1, on Forge, NeoForge and Fabric.
+- **22 versions** in one go: Minecraft 1.12.2 to 26.4.1, on Forge, NeoForge and Fabric.
 - **Copper Spade** and **Enhanced Copper Spade** (1.17.1 and newer).
 - **Area preview**: an outline shows every block your next swing takes. It's on from the start, right-click in the air turns it off and on.
 - **3x3 paths**: right-click grass and you get nine path blocks at once. Sneak for just one.
